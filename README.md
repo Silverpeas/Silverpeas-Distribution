@@ -106,12 +106,12 @@ directory of the installer).
 
 ## Installing and running Silverpeas
 
-1. Install a JDK 17 and a Wildfly 34, and set up the database to be used by Silverpeas.
+1. Install a JDK 21 and a Wildfly 42, and set up the database to be used by Silverpeas.
 2. Unpack the distribution archive wherever you want.
 3. Set the two required environment variables:
    ```bash
    $ export SILVERPEAS_HOME=/path/to/silverpeas-<version>-<server>
-   $ export JBOSS_HOME=/path/to/wildfly-34.x.x.Final
+   $ export JBOSS_HOME=/path/to/wildfly-42.x.x.Final
    ```
    Both are checked by `silversetup`; the installation fails fast if one of them isn't set or
    doesn't refer to an existing directory. (`SILVERPEAS_HOME` is computed by the launcher itself,
